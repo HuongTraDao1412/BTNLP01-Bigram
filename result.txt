@@ -1,0 +1,48 @@
+## Kết quả tính
+Nhập câu cần tính xác suất: Hôm nay trời đẹp lắm
+Câu kiểm tra: Hôm nay trời đẹp lắm
+Xác suất: 0.00028314028314028317
+
+Sinh câu mới:
+- tôi muốn đi xem phim
+- tôi thích lập trình viên
+- tôi thích học viễn tưởng
+- trí tuệ nhân tạo
+- tôi muốn đi làm mỗi ngày
+
+## Kết quả một số câu và các câu sinh ra từ mô hình
+-01
+Nhập câu cần tính xác suất: Tôi đi dạo công viên
+Câu kiểm tra: Tôi đi dạo công viên
+Xác suất: 0.0006913580246913581
+
+Sinh câu mới:
+- tôi muốn trở thành kỹ sư ai
+- hôm nay tôi thích lập trình java
+- tôi thích làm bài tập suốt đời
+- tôi thích đi học bài tập
+- tôi muốn đi học máy cần thuật toán
+
+-02
+Nhập câu cần tính xác suất: Tôi muốn đi xem phim
+Câu kiểm tra: Tôi muốn đi xem phim
+Xác suất: 0.0005267489711934157
+
+Sinh câu mới:
+- tôi muốn đạt được mục tiêu
+- tôi đang học máy cần chăm chỉ
+- học nlp
+- tôi đang viết blog
+- tôi thích chạy bộ buổi sáng
+
+-03
+Nhập câu cần tính xác suất: tôi thích chạy bộ buổi sáng
+Câu kiểm tra: tôi thích chạy bộ buổi sáng
+Xác suất: 0.0015273865414710487
+
+Sinh câu mới:
+- học dữ liệu
+- tôi thích học
+- tôi muốn đi công nghệ
+- tôi viết nhật ký
+- tôi học xử lý ngôn ngữ tự nhiên rất thú vị

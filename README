@@ -1,0 +1,90 @@
+# Vietnamese Bigram Language Model
+
+## Giới thiệu
+
+Dự án này xây dựng **mô hình ngôn ngữ Bigram mức âm tiết cho tiếng Việt**.
+
+Mô hình có thể:
+
+- Huấn luyện từ corpus tiếng Việt
+- Tính xác suất của một câu
+- Sinh câu mới dựa trên xác suất Bigram
+
+---
+
+## Cấu trúc project 
+bigram/
+│
+├── corpus.txt
+├── bigram.py
+├── result.txt 
+└── README.md 
+
+---
+
+## Corpus
+
+Corpus gồm 150 câu tiếng Việt đơn giản.
+
+Ví dụ:
+
+
+trời hôm nay đẹp
+tôi đi học mỗi ngày
+tôi rất thích học công nghệ
+
+
+---
+
+## Cài đặt
+
+Yêu cầu:
+
+
+Python 3.x
+
+
+Clone repository:
+
+
+git clone https://github.com/HuongTraDao1412/BTNLP01-Bigram
+
+
+
+---
+
+## Chạy chương trình
+
+
+python bigram.py
+
+
+Ví dụ output:
+
+
+Câu kiểm tra: hôm nay trời đẹp lắm
+Xác suất: 0.00028314028314028317
+
+Sinh câu mới:
+- tôi muốn đi dạo
+- tôi học dữ liệu
+- tôi thích nhạc buổi tối
+- thời tiết hôm nay đẹp
+- tôi thích học máy
+
+
+---
+
+## Công thức Bigram
+
+Bigram xác suất:
+
+
+Xác xuất câu:
+
+P(w1,w2,...,wn) = ∏ P(wi | wi-1)
+
+Trong đó:
+
+P(wi | wi-1) = Count(wi-1, wi) / Count(wi-1)
+
